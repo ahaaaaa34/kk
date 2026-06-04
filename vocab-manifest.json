@@ -1,0 +1,18 @@
+{
+  "name": "英単語学習",
+  "short_name": "英単語",
+  "description": "英検対応英単語学習PWA（フラッシュカード）",
+  "start_url": "./vocab.html",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f6f6f4",
+  "theme_color": "#1a1a1a",
+  "icons": [
+    {
+      "src": "vocab-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
